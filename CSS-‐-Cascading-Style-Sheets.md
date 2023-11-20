@@ -6,17 +6,17 @@ For instance, you can use CSS to define that all paragraph text in your HTML sho
 
 # Goals
 
-1. 1. Understanding Selectors: Learn how to target specific HTML elements using selectors to apply styling.
-1. 2. Mastering Layouts: Understand different layout models (e.g., Flexbox, Grid) to create various webpage structures.
-1. 3. Responsive Design: Ability to create designs that adapt to different screen sizes using media queries and responsive techniques.
-1. 4. Typography and Fonts: Learn to style text effectively, choose appropriate fonts, sizes, spacing, and styles for better readability and aesthetics.
-1. 5. Box Model Mastery: Understand padding, margin, border, and how they affect element layout and spacing.
-1. 6. Effective Use of Colors and Backgrounds: Learn about color theory, gradients, backgrounds, and how to use them to enhance visual appeal.
-1. 7. CSS Animations and Transitions: Ability to create animations and transitions to add interactivity and engagement to web elements.
-1. 8. Browser Compatibility: Understand cross-browser compatibility issues and how to write CSS that works well across different browsers.
-1. 9. Optimization and Performance: Knowledge of best practices to optimize CSS for faster load times and better performance.
-1. 10. Maintainable and Scalable Code: Learn about CSS methodologies and architectures to write clean, modular, and scalable code for larger projects.
-1. 11. Debugging and Troubleshooting: Acquire skills to identify and fix CSS issues using browser developer tools and debugging techniques.
-1. 12. Keeping Updated: Stay updated with new CSS features, browser updates, and best practices to evolve with the technology.
+1. Understanding Selectors: Learn how to target specific HTML elements using selectors to apply styling.
+1. Mastering Layouts: Understand different layout models (e.g., Flexbox, Grid) to create various webpage structures.
+1. Responsive Design: Ability to create designs that adapt to different screen sizes using media queries and responsive techniques.
+1. Typography and Fonts: Learn to style text effectively, choose appropriate fonts, sizes, spacing, and styles for better readability and aesthetics.
+1. Box Model Mastery: Understand padding, margin, border, and how they affect element layout and spacing.
+1. Effective Use of Colors and Backgrounds: Learn about color theory, gradients, backgrounds, and how to use them to enhance visual appeal.
+1. CSS Animations and Transitions: Ability to create animations and transitions to add interactivity and engagement to web elements.
+1. Browser Compatibility: Understand cross-browser compatibility issues and how to write CSS that works well across different browsers.
+1. Optimization and Performance: Knowledge of best practices to optimize CSS for faster load times and better performance.
+1. Maintainable and Scalable Code: Learn about CSS methodologies and architectures to write clean, modular, and scalable code for larger projects.
+1. Debugging and Troubleshooting: Acquire skills to identify and fix CSS issues using browser developer tools and debugging techniques.
+1. Keeping Updated: Stay updated with new CSS features, browser updates, and best practices to evolve with the technology.
 
 # Topics
