@@ -1,18 +1,26 @@
-We will learn the HTML language. Step by step, with small tasks.
+In learning HTML, you'll cover the essentials of markup language, including tags, elements, attributes, structure, semantics, forms, multimedia integration, and accessibility. Step by step, with small tasks.
 
 # Goals
 
-- In learning HTML, you'll cover the essentials of markup language, including tags, elements, attributes, structure, semantics, forms, multimedia integration, and accessibility.
-- Understanding Structure: Grasp the fundamentals of HTML, learning how to structure content effectively using tags.
-- Mastering Tags and Elements: Gain proficiency in various HTML tags and elements to format text, create lists, tables, and more.
-- Applying Semantic Markup: Learn the importance of semantic HTML for better accessibility, SEO, and clearer code structure.
-- Integrating Forms: Understand how to create forms, input fields, and validation techniques for user input.
-- Incorporating Multimedia: Explore embedding images, videos, and audio elements within HTML documents.
-- Grasping Accessibility Standards: Familiarize yourself with making content accessible to users with disabilities through HTML attributes and practices.
-- Staying Updated: Continuously learn about the latest HTML standards and best practices to stay current in the field.
-- Responsive Design Basics: Understand the role of HTML in building responsive web pages that adapt to different devices and screen sizes.
-- Collaborating with CSS and JavaScript: Comprehend how HTML interacts with CSS for styling and JavaScript for dynamic functionality.
-- Troubleshooting and Debugging: Develop the ability to troubleshoot common HTML errors and debug code effectively.
+* Structure Mastery: Understand how to organize content using HTML tags.
+
+* Tag Proficiency: Learn various tags for formatting text, creating lists, and tables.
+
+* Semantic HTML: Embrace semantic markup for accessibility and SEO benefits.
+
+* Form Creation: Master form building, input fields, and validation techniques.
+
+* Multimedia Integration: Embed images, videos, and audio elements.
+
+* Accessibility Awareness: Implement practices for user inclusivity.
+
+* Stay Updated: Keep current with HTML standards and best practices.
+
+* Responsive Design Basics: Grasp HTML's role in responsive web design.
+
+* Collaborate with CSS and JS: Understand HTML's interaction with CSS and JavaScript.
+
+* Debugging Skills: Troubleshoot HTML errors effectively.
 
 # Roadmap
 
