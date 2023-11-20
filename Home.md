@@ -15,7 +15,7 @@ This wiki contains all the learning materials, schedule and other guides
 
 ## Topics
 - [Introduction](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/Introduction)
-- 5 weeks of HTML
+- [HTML](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/HTML-Topics)
 - 5 weeks of CSS
 - 5 weeks of JavaScript
 - 5 weeks of Frameworks
