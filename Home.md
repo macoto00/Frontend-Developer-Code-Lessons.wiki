@@ -14,7 +14,7 @@ This wiki contains all the learning materials, schedule and other guides
 - Interview Practise
 
 ## Topics
-- 5 weeks of Introduction, Development Setup, Git, GitHub
+- [Introduction](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/Introduction)
 - 5 weeks of HTML
 - 5 weeks of CSS
 - 5 weeks of JavaScript
