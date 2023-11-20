@@ -1,4 +1,4 @@
-HTML - Hyper Text Markup Language.
+HTML, or Hypertext Markup Language, is the standard language used to create web pages and define their structure. It consists of a set of elements or tags that describe the content of a webpage.
 
 In learning HTML, you'll cover the essentials of markup language, including tags, elements, attributes, structure, semantics, forms, multimedia integration, and accessibility. Step by step, with small tasks.
 
