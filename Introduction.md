@@ -1,5 +1,3 @@
-# Introduction
-
 ## Development Environment Setup, Introduction, Git, GitHub
 
 Meet your mentors, classmates and the informations you need to know about the course.
