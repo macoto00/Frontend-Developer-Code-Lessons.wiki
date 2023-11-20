@@ -9,9 +9,6 @@ In learning HTML, you'll cover the essentials of markup language, including tags
 * Multimedia Integration: Embed images, videos, and audio elements.
 * Accessibility Awareness: Implement practices for user inclusivity.
 * Stay Updated: Keep current with HTML standards and best practices.
-* Responsive Design Basics: Grasp HTML's role in responsive web design.
-* Collaborate with CSS and JS: Understand HTML's interaction with CSS and JavaScript.
-* Debugging Skills: Troubleshoot HTML errors effectively.
 
 # Roadmap
 
