@@ -31,7 +31,3 @@ Meet your mentors, classmates and the informations you need to know about the co
 - InteliJ IDEA Community Edition - https://www.jetbrains.com/idea/
 - "Hello World!"
 - Get familiar with the tools: the browser, the editor 
-
-### Lessons
-
-- Lesson-1: Introduction
