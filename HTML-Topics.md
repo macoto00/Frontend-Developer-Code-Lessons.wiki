@@ -1,3 +1,5 @@
+HTML - Hyper Text Markup Language.
+
 In learning HTML, you'll cover the essentials of markup language, including tags, elements, attributes, structure, semantics, forms, multimedia integration, and accessibility. Step by step, with small tasks.
 
 # Goals
