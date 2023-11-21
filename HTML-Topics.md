@@ -12,7 +12,7 @@ In learning HTML, you'll cover the essentials of markup language, including tags
 * Accessibility Awareness: Implement practices for user inclusivity.
 * Stay Updated: Keep current with HTML standards and best practices.
 
-# Roadmap
+# Topics
 
 - [Topic 1 - HTML Basics](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/HTML%20Topics/Topics/Topic%201)
 - [Topic 2 - HTML Basic Playground](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/HTML%20Topics/Topics/Topic%202)
