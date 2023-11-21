@@ -68,7 +68,7 @@ A good analogy to understand the role of HTML, CSS, and JavaScript in website de
 
 ### How Browsers Works?
 
-When a client, such as a user's you and me web browser, sends a request for a website like https://www.linkedin.com, it sends a message to a web server that hosts the website. This message includes information about the requested URL, like the domain name and the path to the specific page or resource. 
+When a client, such as a user's you and me web browser, sends a request for a website like https://github.com/, it sends a message to a web server that hosts the website. This message includes information about the requested URL, like the domain name and the path to the specific page or resource. 
 
 The web server then receives the request and processes it by locating the requested resource and generating a response. This response typically includes the HTML, CSS, and JavaScript files that make up the web page, along with any additional resources like images or videos.
 
@@ -77,3 +77,11 @@ The web server then receives the request and processes it by locating the reques
 Once the web server has generated the response, it sends it back to the client, which is usually the user's web browser. The response is sent as a series of packets that are transmitted over the internet using the HTTP (Hypertext Transfer Protocol) protocol.
 
 The client's web browser then receives the response and interprets it using the HTML, CSS, and JavaScript files that were included. This allows the browser to display the webpage to the user, complete with all the text, images, and interactive elements.
+
+### URL parts 
+
+URL stands for Uniform Resource Locator. A URL is nothing more than the address of a given unique resource on the Web. In theory, each valid URL points to a unique resource. Such resources can be an HTML page, a CSS document, an image, etc. In practice, there are some exceptions, the most common being a URL pointing to a resource that no longer exists or that has moved. As the resource represented by the URL and the URL itself are handled by the Web server, it is up to the owner of the web server to carefully manage that resource and its associated URL.
+
+![mdn-url-all](https://github.com/macoto00/Frontend-Developer-Code-Lessons/assets/117540231/a99fff91-907c-41c2-a244-1622b892f415)
+
+See moore at - https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_URL
