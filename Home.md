@@ -41,12 +41,6 @@ At first, we will cover essential pillars of successful coding endeavors: Introd
 
 - Creating, downloading, installing & setting up your daily dev bread software.
 
-`likeThisOne`
-
-```
-  Like this one
-```
-
 By the end of these, you'll possess the technical skills to code but also the essential tools and knowledge to thrive in the coding ecosystem. Let's dive in and unlock the exciting world of coding together!
 
 ## HTML
