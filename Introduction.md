@@ -20,6 +20,7 @@ Meet your mentors, classmates and the informations you need to know about the co
 ### Goals
 
 - Course basics
+- GOOGLE Chrome - https://www.google.com/intl/cs/chrome/
 - Discord Chat - https://discord.com/
 - Github profile creation - https://github.com/
 - Repository creation
