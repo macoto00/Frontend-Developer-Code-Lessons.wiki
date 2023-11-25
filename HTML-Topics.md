@@ -16,7 +16,7 @@ In learning HTML, you'll cover the essentials of markup language, including tags
 
 General Page
 
-- [HTML Topics - Introduction](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/HTML%20Topics)
+- [HTML Topics](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/HTML%20Topics)
 
 Topics
 
