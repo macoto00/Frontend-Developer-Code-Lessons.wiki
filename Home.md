@@ -17,9 +17,9 @@ This wiki contains all the learning materials, schedule and other guides
 - [Introduction](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/Introduction)
 - [HTML - Hyper Text Markup Language](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/HTML-Topics)
 - [CSS - Cascading Style Sheets](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/CSS-Topics)
-- 5 weeks of JavaScript
-- 5 weeks of Frameworks
-- 5 weeks of Deployment
+- JavaScript
+- Advanced Frameworks
+- Deployment
 - Final Project Showcase
 
 ## Introduction, Development Setup, Git, GitHub
