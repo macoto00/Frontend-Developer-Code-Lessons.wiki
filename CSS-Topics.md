@@ -20,3 +20,16 @@ For instance, you can use CSS to define that all paragraph text in your HTML sho
 1. Keeping Updated: Stay updated with new CSS features, browser updates, and best practices to evolve with the technology.
 
 # Topics
+
+General topics
+
+- [CSS Topics](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/CSS%20Topics)
+
+Topics
+
+- [CSS Topics](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/CSS%20Topics)
+- [CSS Topics](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/CSS%20Topics)
+- [CSS Topics](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/CSS%20Topics)
+- [CSS Topics](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/CSS%20Topics)
+- [CSS Topics](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/CSS%20Topics)
+- [CSS Topics](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/CSS%20Topics)
