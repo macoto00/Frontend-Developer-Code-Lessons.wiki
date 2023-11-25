@@ -14,6 +14,7 @@ In learning HTML, you'll cover the essentials of markup language, including tags
 
 # Topics
 
-- [Topic 1 - HTML Basics](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/HTML%20Topics/Topics/Topic%201)
-- [Topic 2 - HTML Basic Playground](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/HTML%20Topics/Topics/Topic%202)
-- [Topic 3 - HTML Simple website](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/HTML%20Topics/Topics/Topic%203)
+- [HTML Topic 1 - Introduction](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/HTML%20Topics/Topics/Topic%201)
+- [HTML Topic 2 - Basics](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/HTML%20Topics/Topics/Topic%202)
+- [HTML Topic 3 - Basic Playground](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/HTML%20Topics/Topics/Topic%203)
+- [HTML Topic 4 - Simple HTML multi-page website](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/HTML%20Topics/Topics/Topic%204)
