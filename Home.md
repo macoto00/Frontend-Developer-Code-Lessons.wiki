@@ -17,10 +17,11 @@ This wiki contains all the learning materials, schedule and other guides
 - [Introduction](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/Introduction)
 - [HTML - Hyper Text Markup Language](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/HTML-Topics)
 - [CSS - Cascading Style Sheets](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/CSS-Topics)
-- JavaScript
-- Advanced Frameworks
-- Deployment
-- Final Project Showcase
+- [JS - JavaScript](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/JS%20Topics)
+- [Advanced Frameworks](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/CSS-Topics)
+- [Deployment](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/CSS-Topics)
+- [Interview Practise](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/Interview%20Practise)
+- [Final Project Showcase](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/CSS-Topics)
 
 ## Introduction, Development Setup, Git, GitHub
 At first, we will cover essential pillars of successful coding endeavors: Introduction, Development Setup, Git, and GitHub.
