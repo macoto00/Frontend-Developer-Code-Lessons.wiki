@@ -24,6 +24,6 @@ This wiki contains all the learning materials, schedule and other guides
 - [JS - JavaScript](https://github.com/macoto00/Frontend-Developer-Code-Lessons/wiki/JS-Topics)
 - [Advanced Frameworks](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/Advanced%20Frameworks%20Topics)
 - [Deployment](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/Deploy)
-- [Interview Practice](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/Interview%20Practise)
+- [Interview Practice](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/Interview%20Practice)
 - [Final Project Showcase](https://github.com/macoto00/Frontend-Developer-Code-Lessons/tree/main/Final%20Projects%20Showdown)
 
